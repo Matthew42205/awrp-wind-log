@@ -1981,3 +1981,11 @@ timestamp_utc,wind_from_deg_10m,wind_speed_ms_10m,wind_from_deg_100m,wind_speed_
 2026-11-28T11:00,142,4.9,146,8.6,ukmo_uk_deterministic_2km,False,322,Arkendale (2.1km),326,Arkendale (2.1km)
 2026-11-28T12:00,136,6.1,138,10.8,ukmo_uk_deterministic_2km,False,316,Arkendale (2.1km),318,Arkendale (2.1km)
 2026-11-28T13:00,138,6.8,142,12.1,ukmo_uk_deterministic_2km,False,318,Arkendale (2.1km),322,Arkendale (2.1km)
+2026-11-28T14:00,140,6.4,142,11.4,ukmo_uk_deterministic_2km,False,320,Arkendale (2.1km),322,Arkendale (2.1km)
+2026-11-28T15:00,140,7.2,142,12.5,ukmo_uk_deterministic_2km,False,320,Arkendale (2.1km),322,Arkendale (2.1km)
+2026-11-28T16:00,148,7.1,148,12.2,ukmo_uk_deterministic_2km,False,328,,328,
+2026-11-28T17:00,152,6.2,156,11.2,ukmo_uk_deterministic_2km,False,332,Thornbar Farm (0.7km),336,Thornbar Farm (0.7km)
+2026-11-28T18:00,160,5.9,162,11.1,ukmo_uk_deterministic_2km,False,340,Thornbar Farm (0.7km),342,Thornbar Farm (0.7km)
+2026-11-28T19:00,154,4.8,164,9.9,ukmo_uk_deterministic_2km,False,334,Thornbar Farm (0.7km),344,Thornbar Farm (0.7km)
+2026-11-28T20:00,178,4.4,184,9.0,ukmo_uk_deterministic_2km,False,358,South Farm (0.4km);Thornbar Farm (0.7km),4,South Farm (0.4km);Thornbar Farm (0.7km);Mickledale Farm (1.8km);Marton cum Grafton (3.3km)
+2026-11-28T21:00,180,3.9,204,7.9,ukmo_uk_deterministic_2km,False,0,South Farm (0.4km);Thornbar Farm (0.7km);Marton cum Grafton (3.3km),24,South Farm (0.4km);Mickledale Farm (1.8km);Marton Moor Farm (1.8km);Marton cum Grafton (3.3km)
