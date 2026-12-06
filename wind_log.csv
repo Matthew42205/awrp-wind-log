@@ -2156,3 +2156,8 @@ timestamp_utc,wind_from_deg_10m,wind_speed_ms_10m,wind_from_deg_100m,wind_speed_
 2026-12-05T18:00,244,1.9,254,5.4,ukmo_uk_deterministic_2km,True,64,,74,Little Ouseburn (4.1km);Great Ouseburn (4.6km)
 2026-12-05T19:00,292,1.6,272,5.3,ukmo_uk_deterministic_2km,True,112,,92,Walls Close House (0.6km);Little Ouseburn (4.1km)
 2026-12-05T20:00,344,1.5,312,3.9,ukmo_uk_deterministic_2km,True,164,,132,Allerton Mauleverer (2.1km);Hopperton (3.3km);Whixley (4.1km);Green Hammerton (6.0km)
+2026-12-05T21:00,330,1.9,352,5.3,ukmo_uk_deterministic_2km,True,150,,172,Allerton Castle (1.9km);Allerton Mauleverer (2.1km);Hopperton (3.3km)
+2026-12-05T22:00,358,4.1,4,7.3,ukmo_uk_deterministic_2km,False,178,Allerton Castle (1.9km),184,
+2026-12-05T23:00,354,3.6,2,7.0,ukmo_uk_deterministic_2km,False,174,Allerton Castle (1.9km);Allerton Mauleverer (2.1km);Hopperton (3.3km),182,
+2026-12-06T00:00,350,3.4,2,6.6,ukmo_uk_deterministic_2km,False,170,Allerton Castle (1.9km);Allerton Mauleverer (2.1km);Hopperton (3.3km),182,
+2026-12-06T01:00,348,2.9,360,5.9,ukmo_uk_deterministic_2km,False,168,Allerton Castle (1.9km);Allerton Mauleverer (2.1km);Hopperton (3.3km),180,
