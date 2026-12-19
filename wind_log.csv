@@ -2471,3 +2471,8 @@ timestamp_utc,wind_from_deg_10m,wind_speed_ms_10m,wind_from_deg_100m,wind_speed_
 2026-12-18T21:00,162,6.1,164,11.7,ukmo_uk_deterministic_2km,False,342,Thornbar Farm (0.7km),344,Thornbar Farm (0.7km)
 2026-12-18T22:00,158,5.6,162,10.4,ukmo_uk_deterministic_2km,False,338,Thornbar Farm (0.7km),342,Thornbar Farm (0.7km)
 2026-12-18T23:00,162,5.9,166,11.0,ukmo_uk_deterministic_2km,False,342,Thornbar Farm (0.7km),346,South Farm (0.4km);Thornbar Farm (0.7km)
+2026-12-19T00:00,146,6.2,150,11.4,ukmo_uk_deterministic_2km,False,326,Arkendale (2.1km),330,
+2026-12-19T01:00,148,6.8,152,11.9,ukmo_uk_deterministic_2km,False,328,,332,Thornbar Farm (0.7km)
+2026-12-19T02:00,148,7.8,150,13.5,ukmo_uk_deterministic_2km,False,328,,330,
+2026-12-19T03:00,148,7.2,152,12.8,ukmo_uk_deterministic_2km,False,328,,332,Thornbar Farm (0.7km)
+2026-12-19T04:00,144,7.1,148,12.6,ukmo_uk_deterministic_2km,False,324,Arkendale (2.1km),328,
