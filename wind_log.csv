@@ -2494,3 +2494,6 @@ timestamp_utc,wind_from_deg_10m,wind_speed_ms_10m,wind_from_deg_100m,wind_speed_
 2026-12-19T20:00,18,1.8,338,0.8,ukmo_uk_deterministic_2km,True,198,,158,
 2026-12-19T21:00,26,1.4,14,0.9,ukmo_uk_deterministic_2km,True,206,,194,
 2026-12-19T22:00,106,1.4,112,1.5,ukmo_uk_deterministic_2km,True,286,,292,
+2026-12-19T23:00,96,0.9,106,1.4,ukmo_uk_deterministic_2km,True,276,,286,
+2026-12-20T00:00,66,1.1,94,2.3,ukmo_uk_deterministic_2km,True,246,,274,
+2026-12-20T01:00,0,1.4,36,2.1,ukmo_uk_deterministic_2km,True,180,,216,Coneythorpe (1.6km);Flaxby (2.2km)
