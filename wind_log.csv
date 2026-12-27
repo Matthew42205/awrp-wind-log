@@ -2679,3 +2679,8 @@ timestamp_utc,wind_from_deg_10m,wind_speed_ms_10m,wind_from_deg_100m,wind_speed_
 2026-12-27T13:00,250,5.6,252,10.1,ukmo_uk_deterministic_2km,False,70,Marton Cottage Farm (1.8km);Little Ouseburn (4.1km);Great Ouseburn (4.6km),72,Little Ouseburn (4.1km);Great Ouseburn (4.6km)
 2026-12-27T14:00,250,6.4,250,11.1,ukmo_uk_deterministic_2km,False,70,Marton Cottage Farm (1.8km);Little Ouseburn (4.1km);Great Ouseburn (4.6km),70,Marton Cottage Farm (1.8km);Little Ouseburn (4.1km);Great Ouseburn (4.6km)
 2026-12-27T15:00,244,8.4,246,14.8,ukmo_uk_deterministic_2km,False,64,Marton Cottage Farm (1.8km);Little Ouseburn (4.1km);Great Ouseburn (4.6km),66,Marton Cottage Farm (1.8km);Little Ouseburn (4.1km);Great Ouseburn (4.6km)
+2026-12-27T16:00,248,7.6,248,13.7,ukmo_uk_deterministic_2km,False,68,Marton Cottage Farm (1.8km);Little Ouseburn (4.1km);Great Ouseburn (4.6km),68,Marton Cottage Farm (1.8km);Little Ouseburn (4.1km);Great Ouseburn (4.6km)
+2026-12-27T17:00,248,6.6,244,12.6,ukmo_uk_deterministic_2km,False,68,Marton Cottage Farm (1.8km);Little Ouseburn (4.1km);Great Ouseburn (4.6km),64,Marton Cottage Farm (1.8km);Little Ouseburn (4.1km);Great Ouseburn (4.6km)
+2026-12-27T18:00,254,7.1,256,13.1,ukmo_uk_deterministic_2km,False,74,Little Ouseburn (4.1km);Great Ouseburn (4.6km),76,Little Ouseburn (4.1km);Great Ouseburn (4.6km)
+2026-12-27T19:00,258,7.2,264,12.6,ukmo_uk_deterministic_2km,False,78,Little Ouseburn (4.1km);Great Ouseburn (4.6km),84,Walls Close House (0.6km);Little Ouseburn (4.1km);Great Ouseburn (4.6km)
+2026-12-27T20:00,266,6.6,266,11.6,ukmo_uk_deterministic_2km,False,86,Walls Close House (0.6km);Little Ouseburn (4.1km);Great Ouseburn (4.6km),86,Walls Close House (0.6km);Little Ouseburn (4.1km);Great Ouseburn (4.6km)
