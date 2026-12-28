@@ -2684,3 +2684,7 @@ timestamp_utc,wind_from_deg_10m,wind_speed_ms_10m,wind_from_deg_100m,wind_speed_
 2026-12-27T18:00,254,7.1,256,13.1,ukmo_uk_deterministic_2km,False,74,Little Ouseburn (4.1km);Great Ouseburn (4.6km),76,Little Ouseburn (4.1km);Great Ouseburn (4.6km)
 2026-12-27T19:00,258,7.2,264,12.6,ukmo_uk_deterministic_2km,False,78,Little Ouseburn (4.1km);Great Ouseburn (4.6km),84,Walls Close House (0.6km);Little Ouseburn (4.1km);Great Ouseburn (4.6km)
 2026-12-27T20:00,266,6.6,266,11.6,ukmo_uk_deterministic_2km,False,86,Walls Close House (0.6km);Little Ouseburn (4.1km);Great Ouseburn (4.6km),86,Walls Close House (0.6km);Little Ouseburn (4.1km);Great Ouseburn (4.6km)
+2026-12-27T21:00,264,6.7,270,11.9,ukmo_uk_deterministic_2km,False,84,Walls Close House (0.6km);Little Ouseburn (4.1km);Great Ouseburn (4.6km),90,Walls Close House (0.6km);Little Ouseburn (4.1km)
+2026-12-27T22:00,270,8.4,272,14.6,ukmo_uk_deterministic_2km,False,90,Walls Close House (0.6km);Little Ouseburn (4.1km),92,Walls Close House (0.6km);Little Ouseburn (4.1km)
+2026-12-27T23:00,268,8.4,272,14.4,ukmo_uk_deterministic_2km,False,88,Walls Close House (0.6km);Little Ouseburn (4.1km),92,Walls Close House (0.6km);Little Ouseburn (4.1km)
+2026-12-28T00:00,270,7.1,274,12.8,ukmo_uk_deterministic_2km,False,90,Walls Close House (0.6km);Little Ouseburn (4.1km),94,Walls Close House (0.6km);Little Ouseburn (4.1km);Whixley (4.1km)
