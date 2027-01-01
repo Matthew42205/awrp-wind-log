@@ -2791,3 +2791,12 @@ timestamp_utc,wind_from_deg_10m,wind_speed_ms_10m,wind_from_deg_100m,wind_speed_
 2027-01-01T05:00,204,2.5,216,5.9,ukmo_uk_deterministic_2km,False,24,South Farm (0.4km);Mickledale Farm (1.8km);Marton Moor Farm (1.8km);Marton cum Grafton (3.3km),36,Marton Cottage Farm (1.8km);Mickledale Farm (1.8km);Marton Moor Farm (1.8km);Marton cum Grafton (3.3km)
 2027-01-01T06:00,204,2.8,218,6.8,ukmo_uk_deterministic_2km,False,24,South Farm (0.4km);Mickledale Farm (1.8km);Marton Moor Farm (1.8km);Marton cum Grafton (3.3km),38,Marton Cottage Farm (1.8km);Mickledale Farm (1.8km);Marton Moor Farm (1.8km);Marton cum Grafton (3.3km)
 2027-01-01T07:00,192,2.5,218,5.8,ukmo_uk_deterministic_2km,False,12,South Farm (0.4km);Thornbar Farm (0.7km);Mickledale Farm (1.8km);Marton cum Grafton (3.3km),38,Marton Cottage Farm (1.8km);Mickledale Farm (1.8km);Marton Moor Farm (1.8km);Marton cum Grafton (3.3km)
+2027-01-01T08:00,218,1.7,242,3.3,ukmo_uk_deterministic_2km,True,38,,62,Marton Cottage Farm (1.8km);Little Ouseburn (4.1km);Great Ouseburn (4.6km)
+2027-01-01T09:00,266,1.4,292,1.9,ukmo_uk_deterministic_2km,True,86,,112,
+2027-01-01T10:00,14,1.2,332,4.0,ukmo_uk_deterministic_2km,True,194,,152,Allerton Castle (1.9km);Allerton Mauleverer (2.1km);Hopperton (3.3km)
+2027-01-01T11:00,344,1.8,336,3.8,ukmo_uk_deterministic_2km,True,164,,156,Allerton Castle (1.9km);Allerton Mauleverer (2.1km);Hopperton (3.3km)
+2027-01-01T12:00,330,2.1,338,3.6,ukmo_uk_deterministic_2km,False,150,Allerton Castle (1.9km);Allerton Mauleverer (2.1km);Hopperton (3.3km),158,Allerton Castle (1.9km);Allerton Mauleverer (2.1km);Hopperton (3.3km)
+2027-01-01T13:00,336,1.5,336,2.4,ukmo_uk_deterministic_2km,True,156,,156,Allerton Castle (1.9km);Allerton Mauleverer (2.1km);Hopperton (3.3km)
+2027-01-01T14:00,278,1.5,274,2.5,ukmo_uk_deterministic_2km,True,98,,94,Walls Close House (0.6km);Little Ouseburn (4.1km);Whixley (4.1km)
+2027-01-01T15:00,270,1.7,304,4.8,ukmo_uk_deterministic_2km,True,90,,124,Whixley (4.1km);Green Hammerton (6.0km)
+2027-01-01T16:00,290,2.8,304,7.0,ukmo_uk_deterministic_2km,False,110,Walls Close House (0.6km);Whixley (4.1km);Green Hammerton (6.0km),124,Whixley (4.1km);Green Hammerton (6.0km)
